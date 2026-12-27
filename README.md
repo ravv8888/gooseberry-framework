@@ -1,4 +1,4 @@
-<img width="300" height="108" alt="gooseberry-logo-panel" src="https://github.com/user-attachments/assets/cef00f65-b346-4bbe-87ee-8c7da0f5282f" />
+<img width="600" height="216" alt="gooseberry-logo-panel" src="https://github.com/user-attachments/assets/cef00f65-b346-4bbe-87ee-8c7da0f5282f" />
 
 ## gooseberry
 
