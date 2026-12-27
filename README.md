@@ -1,5 +1,6 @@
 <img width="300" height="108" alt="gooseberry-logo-panel" src="https://github.com/user-attachments/assets/cef00f65-b346-4bbe-87ee-8c7da0f5282f" />
-# gooseberry
+
+## gooseberry
 
 Minimalny framework REST, WebSocket i gRPC (HTTP/1.1, HTTP/2, HTTP/3) z prostym ORM (PostgreSQL, MySQL, MariaDB) dla języka [Goose](https://github.com/aardappel/goose):
 plik w `routes/` to ścieżka, funkcja w pliku to metoda HTTP.
