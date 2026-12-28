@@ -1,0 +1,33 @@
+syntax = "proto3";
+package notes.v1;
+
+service Notes {
+  rpc Create(NewNote) returns (Note);
+  rpc Get(GetNote) returns (Note);
+  rpc List(ListNotes) returns (stream Note);         // all notes, then it ends
+  rpc Watch(ListNotes) returns (stream Note);        // new notes, for as long as the client stays
+  rpc AddMany(stream NewNote) returns (AddResult); // many notes in one call
+  rpc Chat(stream ChatMessage) returns (stream ChatMessage);
+}
+
+enum Priority {
+  PRIORITY_NORMAL = 0;
+  PRIORITY_HIGH = 1;
+}
+
+message NewNote {
+  string title = 1;
+  Priority priority = 2;
+  repeated string tags = 3;
+  optional string author = 4;
+}
+
+message Note {
+  int64 id = 1;
+  NewNote note = 2;
+}
+
+message GetNote { int64 id = 1; }
+message ListNotes { string tag = 1; } // empty: all of them
+message AddResult { int32 added = 1; }
+message ChatMessage { string name = 1; string text = 2; }
