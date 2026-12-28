@@ -1,0 +1,4 @@
+syntax = 'proto3';
+package far.away;
+enum Shape { SHAPE_NONE = 0; SHAPE_ROUND = 1; SHAPE_ODD = -7; }
+message Place { string name = 1; repeated double at = 2; enum Kind { TOWN = 0; SEA = 5; } Kind kind = 3; }
