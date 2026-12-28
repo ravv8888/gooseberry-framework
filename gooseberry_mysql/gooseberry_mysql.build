@@ -1,0 +1,18 @@
+// Needs OpenSSL with its headers (Debian and Ubuntu: libssl-dev).
+c_sources = [
+    "mysql.c",
+    "vendor/src/blocking.c",
+    "vendor/src/buffer.c",
+    "vendor/src/builder.c",
+    "vendor/src/charset.c",
+    "vendor/src/client.c",
+    "vendor/src/error.c",
+    "vendor/src/packet_parser.c",
+    "vendor/src/protocol.c",
+    "vendor/src/reader.c",
+    "vendor/src/socket.c",
+    "vendor/src/vendor/curl_hostcheck.c",
+    "vendor/src/vendor/openssl_hostname_validation.c",
+];
+c_include = ["../gooseberry", "vendor/inc"];
+c_libs = ["ssl", "crypto"];
