@@ -1,0 +1,4 @@
+// Needs PostgreSQL's client library, libpq (Debian and Ubuntu: libpq-dev).
+c_sources = ["pg.c"];
+c_include = ["../gooseberry"];
+c_libs = ["pq"];
